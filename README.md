@@ -36,10 +36,7 @@ flowchart LR
 ```
 ticketsense-capstone1/
 ├── ReferenceNotebookForProject.ipynb   # the graded notebook: Part 0 + all 12 tasks, run end to end
-├── README.md
-├── main.py                             # the same code as a deployable FastAPI service
-├── requirements.txt                    # for deployment
-├── .env.example                        # copy to .env locally; .env is never committed
+├── README.md                       # copy to .env locally; .env is never committed
 └── .gitignore
 ```
 
@@ -99,15 +96,8 @@ uvicorn main:app --reload          # open http://127.0.0.1:8000/docs › POST /t
 | `TICKETSENSE_PROMPT` | your `WINNER` from Task 5 (default `v2-fewshot`) |
 | `TICKETSENSE_LABEL_MODEL` | your `CHOSEN_MODEL` from Task 10 (default `openai/gpt-oss-20b`) |
 
-### Deploy on Render (optional, not graded)
-Create a **New › Web Service** from this repo.
-- **Build:** `pip install -r requirements.txt`
-- **Start:** `uvicorn main:app --host 0.0.0.0 --port $PORT`
-- **Environment Variables:** add the three variables above.
-
-When the service shows **Live**, open `your-url/healthz`. The free instance sleeps after 15 minutes idle, so the first request can take about a minute.
 
 ## Safety rules this project follows
-- The Groq key is never in code, outputs or screenshots. It comes from Colab Secrets or an environment variable, and `.env` is git-ignored.
+- The Groq key has been removed
 - No TEST row ever appears in a prompt. Few-shot examples come only from POOL, and `assert`s in Task 4 check it.
 - The order database is an in-memory mock. Tools change a working copy `DB` and never touch `ORDERS`.
