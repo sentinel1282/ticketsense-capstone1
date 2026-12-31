@@ -1,5 +1,7 @@
 # Ticketsense-capstone1
 For FDE Program from IIT Delhi
+**Grok Key removed & Deleted from Grok API**
+
 # TicketSense: an LLM order desk for Kartly
 
 Capstone 1 · AI Forward Deployed Engineering (IIT Delhi × Varsity by InterviewBit) · Prashant Khare
